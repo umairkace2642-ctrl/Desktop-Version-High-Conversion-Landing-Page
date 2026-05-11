@@ -1,0 +1,233 @@
+.container {
+    margin: 0;
+    padding: 0;
+   
+   
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+    background-color: rgb(252, 228, 232);
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+
+}
+
+li {
+    list-style-type: none;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgb(65, 60, 60);
+}
+.header-button {
+    padding: 10px 20px;
+    border-radius: 7px;
+    color: white;
+    background-color: rgb(168, 13, 124);
+    border: none;
+    cursor: pointer;
+
+}
+
+.pathways {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    color: rgb(168, 13, 124);
+    margin-bottom: 0;
+}
+
+.logo {
+    width: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: rgb(65, 60, 60);
+    font-weight: bold;
+    text-align: center;
+}
+
+.main-flex {
+    display: flex;
+    justify-content: center;
+    align-items: bottom;
+    height: 500px;
+      background-color: rgb(247, 223, 227);
+}
+.ff{
+    margin-top: 40px;
+    
+}
+
+.journey {
+    margin-top: 40px;
+     color: rgb(65, 60, 60);
+    font-size: 40px;
+    margin-left: 50px;
+}
+
+.jour {
+    font-size: 40px;
+     color: rgb(65, 60, 60);
+    margin-left: 50px;
+}
+
+.path {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 70px;
+    font-size: 40px;
+    color: rgb(168, 13, 124);
+    word-spacing: 10px;
+}
+
+.para {
+    margin-top: 10px;
+    margin-left: 50px;
+    width: 450px;
+    line-height: 1.6rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(65, 60, 60);
+}
+.mini-flex{
+  display:flex;
+  flex-wrap: wrap;
+
+  gap:10px;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 15px;
+}
+i{
+     color: rgb(168, 13, 124);
+
+}
+.points{
+    margin: 20px 50px;
+    line-height: 1.9em;
+}
+.a{
+     margin-left: 50px;
+}
+.imggg{
+
+    width: 100%;
+    margin-bottom: 0;
+    height: 100%;
+}
+.ii{
+     height: 500px;
+    width: 700px;
+}
+.form{
+    box-sizing: border-box;
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 15px;
+    padding:20px;
+     line-height: 1.2rem;
+     font-size: 14px;
+     position: relative;
+     bottom:250px;
+     left: 380px;
+    opacity: 0.8;
+}
+ .p{
+     line-height: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(65, 60, 60);
+    margin-bottom: 5px;
+}
+.start{
+    font-weight: bold;  
+}
+.input{
+    width:90%;
+    border-radius:7px;
+    padding: 7px 10px;
+    margin-bottom: 10px;
+    border: 1px solid silver;
+}
+.new-button{
+     padding: 10px 20px;
+    border-radius: 7px;
+    width: 98%;
+    color: white;
+    background-color: rgb(168, 13, 124);
+    border: none;
+    cursor: pointer;
+}
+.ac{
+    margin-top: 7px;
+    display:flex;
+    font-size: 12px;
+    align-items: center;
+    justify-content: center;
+}
+.footer-he{
+    display:flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+     color: rgb(54, 52, 52);
+}
+.footer-he p{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.footer-he h1{
+    margin: 0;
+    margin: 20px 0 10px 0;
+}
+.abcd{
+    
+    font-size: 45px;
+}
+.ffff{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.footer-flex{
+    margin-top: 30px;
+}
+
+.last-p{
+    width: 100px;
+    text-align: center;
+     line-height: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(65, 60, 60);  
+}
+.last-pp{
+    width: 80px;
+    text-align: center;
+     line-height: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(65, 60, 60);  
+}
+.footer-flex{
+    display: flex;
+    justify-content: space-around;
+}
